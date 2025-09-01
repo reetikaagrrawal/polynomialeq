@@ -6,7 +6,7 @@ This repository contains a simple **Java implementation of Lagrange Interpolatio
 
 ## 🚀 Features
 - Reads a set of data points (x, y).
-- Uses **Lagrange Interpolation Formula** to calculate the polynomial value at a given point.
+- Uses **Classic Formula** to calculate the polynomial value at a given point.
 - Simple, clean Java code.
 
 ---
